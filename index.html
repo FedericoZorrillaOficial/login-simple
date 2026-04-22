@@ -1,0 +1,124 @@
+<html lang="es">  
+  <head>
+    
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" /> 
+    
+    <title>
+      Login simple
+    </title>
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    
+    
+  </head>
+  <body>
+    
+    
+    <section class="loginpanel" aria-labelledby="login-title">
+      
+      <header class="loginpanel_header">
+        
+        <h2 class="loginpanel_header_title">
+          LOGIN
+        </h2>
+        
+        <p class="loginpanel_header_subtitle">
+          Log in to your account
+        </p>
+        
+      </header>
+      
+      
+      <form action="#" autocomplete="on" class="loginpanel_formulario">
+        
+        
+        <div class="formulario_caja boxemail">
+          
+          <label for="email" class="sr-only">email</label>
+          <input id="email" name="email" type="email" inputmode="email" required aria-required="true" placeholder="Email">
+          
+        </div>
+        
+        
+        <div class="formulario_caja boxpassword">
+          
+          <label for="password" class="sr-only">password</label>
+          <input id="password" name="password" type="password" required aria-required="true" placeholder="Password">
+          
+        </div>
+        
+        
+        <button 
+          type="submit" 
+          aria-label="Iniciar sesión"
+        class="">
+          Log in
+        </button>
+        
+        
+        
+      </form>
+      
+      
+      <div class="panel_separador">
+        <hr> O <hr>
+      </div>
+      
+      
+      
+      
+      <!-- GOOGLE LOGIN -->
+      <div id="g_id_onload"
+        data-client_id="TU_CLIENT_ID"
+        data-callback="handleCredentialResponse"
+        data-auto_prompt="false"
+      ></div>
+      
+      <div class="g_id_signin"
+        data-type="standard"
+        data-size="large"
+        data-theme="outline"
+        data-text="signin_with"
+        data-shape="rectangular"
+        data-logo_alignment="left"
+      ></div>
+      
+      
+      <hr style="width:100%;">
+      
+      
+      <aside class="meta">
+        
+        <div class="submeta">
+          <a href="#">
+            Forgot your password?
+          </a>
+        </div>
+        
+        <div class="submeta">
+          <a href="#">
+            Don't have an account? 
+            <span>
+              Sign up
+            </span>
+          </a>
+        </div>
+        
+        
+      </aside>
+      
+      
+      
+    </section>
+    
+    
+    
+    
+    
+    
+    
+  </body>
+</html>

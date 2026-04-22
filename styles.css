@@ -1,0 +1,300 @@
+
+ 
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  
+  body {
+    
+    margin: 0;
+    background: #072;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height:650px;
+    height: 100vh;
+    font-family: system-ui, sans-serif;
+    
+    /*ojo animación 3d*/
+    perspective: 1000px;
+    
+  }
+  
+  
+  .loginpanel {
+    
+    /*ojo animación 3d*/
+    transform-style: preserve-3d;
+    animation: girarY 1.5s, sombraY 1.5s;
+    
+    
+    
+    width: 93%;
+    max-width: 360px;
+    min-width: 300px;
+    min-height:580px;
+    
+    background: #fff;
+    padding: 10px 30px 30px;
+    border-radius: 30px;
+    box-shadow: 5px 5px 2px rgba(60, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 1.3rem;
+    
+  }
+  
+  
+  .loginpanel_header{
+    
+    color:#555;
+    text-align:center;
+    
+  }
+  
+  
+  .loginpanel_header_title{
+    
+    
+    
+  }
+  
+  
+  .loginpanel_header_subtitle{
+    
+    margin:-10px 0 20px;
+    color:#999;
+    animation: fadeInRight 3s ease;
+    
+  }
+  
+  
+  .loginpanel_formulario{
+    
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+    
+  }
+  
+  
+  
+  .sr-only{
+    
+    display:none;
+    
+  }
+  
+  
+  .formulario_caja > input{
+    
+    width: 100%;
+    padding: .75rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 2px rgba(60, 0, 0, 0.4);
+    
+    animation: sombraY2 1.5s;
+    
+    
+  }
+  
+  
+  button {
+    
+    width: 100%;
+    padding: .75rem;
+    font-size: 1rem;
+    font-weight:800;
+    cursor: pointer;
+    background: #0a4;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    box-shadow: 2px 2px 2px rgba(60, 0, 0, 0.4);
+    
+    animation: sombraY2 1.5s;
+    
+  }
+  
+  
+  .panel_separador {
+    
+    display:flex;
+    justify-content:center;
+    color:#aaa;
+    width:70%;
+    
+  }
+  
+  
+  .panel_separador hr{
+    
+    width:49%;
+    max-height:1px;
+    border:none;
+    background:#bbb;
+    
+  }
+  
+  
+  .g_id_signin{
+    
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    border:none;
+    border-radius:10px;
+    
+    animation: fadeInLeft 3s ease;
+    
+  }
+  
+  
+  .meta {
+    
+    text-align: center;
+    margin:10px 0 0;
+    
+    animation: fadeInTop 3s ease;
+    
+  }
+  
+  
+  .submeta{
+    
+    margin:10px;
+    
+  }
+  
+  
+  .meta a{
+    
+    text-decoration:none;
+    font-size:12px;
+    color:#777;
+    margin:10px;
+    
+  }
+  
+  
+  .meta a span{
+    
+    color:#c77;
+    
+  }
+  
+  
+  /*ojo animación 3d*/
+  @keyframes girarY {
+    
+    from { transform: rotateY(-90deg); }
+    to   { transform: rotateY(0deg); }
+    
+  }
+  
+  
+  @keyframes sombraY {
+    
+    0%   { 
+      
+      box-shadow: 100px 50px 2px rgba(60,0,0,0.4); 
+      
+    }
+    
+    100% { 
+      
+      box-shadow: 5px 5px 2px rgba(60,0,0,0.4); 
+      
+    }
+    
+  }
+  
+  
+  @keyframes sombraY2 {
+    
+    0%   { 
+      
+      box-shadow: 60px 30px 2px rgba(60,0,0,0.4); 
+      
+    }
+    
+    
+    100% { 
+      
+      box-shadow: 2px 2px 2px rgba(60, 0, 0, 0.4);
+      
+    }
+    
+  }
+  
+  
+  
+  /* Fade In desde abajo */
+  @keyframes fadeInTop {
+    
+    0% {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    
+    50% {
+      opacity: 0;
+      transform: translateY(50px);
+    }
+    
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    
+  }
+  
+  
+  /* Fade In desde la izquierda */
+  @keyframes fadeInLeft {
+    0% {
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+    
+    50% {
+      opacity: 0;
+      transform: translateX(-50px);
+    }
+    
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+  }
+  
+  
+  /* Fade In desde la derecha */
+  @keyframes fadeInRight {
+    0% {
+      opacity: 0;
+      transform: translateX(50px);
+    }
+    
+    50% {
+      opacity: 0;
+      transform: translateX(50px);
+    }
+    
+    100% {
+      opacity: 1;
+      transform: translateX(0);
+    }
+    
+  }
+  
+  
+  
+ 
+
